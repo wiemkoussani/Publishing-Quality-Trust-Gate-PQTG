@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-05-13T10:01:58.145762Z",
+  "tenant_id": "tenant_antarctic_league_001",
+  "tenant_name": "Antarctic Football League",
+  "story_count": 2,
+  "decisions": [
+    {
+      "tenant_id": "tenant_antarctic_league_001",
+      "story_id": "story_123",
+      "content_hash": "191df792348f058a",
+      "decision": "auto_approve",
+      "publish_confidence": 100,
+      "findings": [],
+      "llm": null,
+      "debug": {
+        "baseline_confidence": 100
+      }
+    },
+    {
+      "tenant_id": "tenant_antarctic_league_001",
+      "story_id": "story_124",
+      "content_hash": "8b8148a9d8f456d7",
+      "decision": "autofix",
+      "publish_confidence": 65,
+      "findings": [
+        {
+          "code": "page.cta_unprofessional",
+          "severity": "medium",
+          "message": "CTA looks unprofessional (excess punctuation/all caps).",
+          "path": "pages[1].action.cta",
+          "data": {
+            "cta": "Live match centre!!!"
+          }
+        },
+        {
+          "code": "page.url_non_https",
+          "severity": "high",
+          "message": "Destination URL is not HTTPS.",
+          "path": "pages[1].action.url",
+          "data": {
+            "url": "http://antarcticfootballleague.com/live"
+          }
+        }
+      ],
+      "llm": null,
+      "debug": {
+        "baseline_confidence": 65
+      }
+    }
+  ],
+  "summary": {
+    "decisions": {
+      "auto_approve": 1,
+      "autofix": 1,
+      "needs_review": 0,
+      "block": 0
+    },
+    "top_finding_codes": [
+      {
+        "code": "page.cta_unprofessional",
+        "count": 1
+      },
+      {
+        "code": "page.url_non_https",
+        "count": 1
+      }
+    ],
+    "llm_enabled": false,
+    "model": null
+  }
+}

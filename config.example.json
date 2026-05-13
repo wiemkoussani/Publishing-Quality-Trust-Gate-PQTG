@@ -1,0 +1,25 @@
+{
+  "tenant_policies": {
+    "*": {
+      "allowed_url_domains": [],
+      "require_https": true,
+      "max_story_title_len": 120,
+      "max_cta_len": 40,
+      "publish_confidence_thresholds": {
+        "auto_approve": 85,
+        "needs_review": 60,
+        "block": 30
+      }
+    }
+  },
+  "groq": {
+    "enabled": true,
+    "base_url": "https://api.groq.com/openai/v1",
+    "model": "llama-3.1-8b-instant",
+    "timeout_seconds": 20,
+    "max_retries": 2
+  },
+  "runtime": {
+    "max_workers": 8
+  }
+}

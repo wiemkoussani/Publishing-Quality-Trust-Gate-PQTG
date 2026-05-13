@@ -1,0 +1,2 @@
+[console_scripts]
+pqtg = pqtg.cli:main
